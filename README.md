@@ -1,5 +1,7 @@
 # Shared Element Transition Dialog
 
+https://github.com/user-attachments/assets/03215a2a-1204-4e2b-8d76-f5c4db711d3d
+
 A dependency-free hold-to-delete Web Component. The confirmation surface,
 text, and buttons transition into a compact success dialog with the Web
 Animations API.
